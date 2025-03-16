@@ -1,0 +1,21 @@
+
+# Functionality ideas
+- Upload
+  - Files
+  - Photos
+  - PDFs
+  - Emails with attachments?
+  - All kinds of files? Mime-types?
+- Ingest by upload
+- Ingest by watching a file directory (Dropbox style)
+- Ingest by email
+  - Target email address (hard to set up for personal use, easy for "commercial" users
+  - Connect to mailbox by POP3 or IMAP to pick up all emails from a folder
+  - Convert to PDFs
+  - IMAP with optional delete when message is processed, or keep on server
+  - POP3?
+- OCR locally
+- Connect to AI models to categorize and pick out information
+- Tags
+- "unread" and "reminders"
+- Can AI models run locally? Mac etc.
